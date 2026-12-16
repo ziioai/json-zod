@@ -1,6 +1,8 @@
 
 # json-zod
 
+![json-zod · 在 Zod 与 JSON 之间转换](./.github/assets/readme-zh-CN.webp)
+
 一个强大的库，用于将 Zod Schema 序列化为 JSON 格式，并能够从 JSON 重新构建 Zod Schema。
 
 ## 🚀 特性
